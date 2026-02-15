@@ -1,0 +1,5 @@
+User-agent: *
+Disallow: /
+
+# Haoma Press Kit - Not for public indexing
+# press.amohaoma.us

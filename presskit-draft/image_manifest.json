@@ -1,0 +1,702 @@
+{
+  "source": "amohaoma.us",
+  "extraction_date": "2026-02-07 07:48:52",
+  "total_images": 115,
+  "categories": {
+    "product": 57,
+    "lifestyle": 57,
+    "logo": 1
+  },
+  "images": [
+    {
+      "filename": "001_IMG_5509.jpg",
+      "category": "lifestyle",
+      "size_kb": 1173.2734375,
+      "path": "06_Images_Lifestyle/001_IMG_5509.jpg"
+    },
+    {
+      "filename": "002_img1_desktop.jpg",
+      "category": "lifestyle",
+      "size_kb": 106.3427734375,
+      "path": "06_Images_Lifestyle/002_img1_desktop.jpg"
+    },
+    {
+      "filename": "004_Caramelized_White_Chocolate_Bar_wit.jpg",
+      "category": "lifestyle",
+      "size_kb": 293.99609375,
+      "path": "06_Images_Lifestyle/004_Caramelized_White_Chocolate_Bar_wit.jpg"
+    },
+    {
+      "filename": "005_Caramelized_White_Chocolate_Bar_wit.jpg",
+      "category": "lifestyle",
+      "size_kb": 687.2900390625,
+      "path": "06_Images_Lifestyle/005_Caramelized_White_Chocolate_Bar_wit.jpg"
+    },
+    {
+      "filename": "007_Chocolate_Covered_Passion_Fruit_Mar.jpg",
+      "category": "lifestyle",
+      "size_kb": 665.06640625,
+      "path": "06_Images_Lifestyle/007_Chocolate_Covered_Passion_Fruit_Mar.jpg"
+    },
+    {
+      "filename": "008_Chocolate_Covered_Passion_Fruit_Mar.jpg",
+      "category": "lifestyle",
+      "size_kb": 575.9443359375,
+      "path": "06_Images_Lifestyle/008_Chocolate_Covered_Passion_Fruit_Mar.jpg"
+    },
+    {
+      "filename": "009_Chocolate_Covered_Red_Berries_Marsh.jpg",
+      "category": "lifestyle",
+      "size_kb": 557.787109375,
+      "path": "06_Images_Lifestyle/009_Chocolate_Covered_Red_Berries_Marsh.jpg"
+    },
+    {
+      "filename": "010_Chocolate_Covered_Red_Berries_Marsh.jpg",
+      "category": "lifestyle",
+      "size_kb": 910.9833984375,
+      "path": "06_Images_Lifestyle/010_Chocolate_Covered_Red_Berries_Marsh.jpg"
+    },
+    {
+      "filename": "011_Chocolate_Covered_Red_Berries_Marsh.jpg",
+      "category": "lifestyle",
+      "size_kb": 688.943359375,
+      "path": "06_Images_Lifestyle/011_Chocolate_Covered_Red_Berries_Marsh.jpg"
+    },
+    {
+      "filename": "013_Chocolate_Covered_Vanilla_Marshmall.jpg",
+      "category": "lifestyle",
+      "size_kb": 931.025390625,
+      "path": "06_Images_Lifestyle/013_Chocolate_Covered_Vanilla_Marshmall.jpg"
+    },
+    {
+      "filename": "014_Chocolate_Covered_Vanilla_Marshmall.jpg",
+      "category": "lifestyle",
+      "size_kb": 777.974609375,
+      "path": "06_Images_Lifestyle/014_Chocolate_Covered_Vanilla_Marshmall.jpg"
+    },
+    {
+      "filename": "015_Milk_Chocolate_Bar___250g_Pouch.jpg",
+      "category": "lifestyle",
+      "size_kb": 299.125,
+      "path": "06_Images_Lifestyle/015_Milk_Chocolate_Bar___250g_Pouch.jpg"
+    },
+    {
+      "filename": "016_Milk_Chocolate_Bar___250g_Pouch.jpg",
+      "category": "lifestyle",
+      "size_kb": 892.77734375,
+      "path": "06_Images_Lifestyle/016_Milk_Chocolate_Bar___250g_Pouch.jpg"
+    },
+    {
+      "filename": "017_Milk_Chocolate_Bar___250g_Pouch.jpg",
+      "category": "lifestyle",
+      "size_kb": 984.392578125,
+      "path": "06_Images_Lifestyle/017_Milk_Chocolate_Bar___250g_Pouch.jpg"
+    },
+    {
+      "filename": "018_Milk_Chocolate_Bar_with_Banana_and.jpg",
+      "category": "lifestyle",
+      "size_kb": 566.66796875,
+      "path": "06_Images_Lifestyle/018_Milk_Chocolate_Bar_with_Banana_and.jpg"
+    },
+    {
+      "filename": "019_Milk_Chocolate_Bar_with_Banana_and.jpg",
+      "category": "lifestyle",
+      "size_kb": 419.5419921875,
+      "path": "06_Images_Lifestyle/019_Milk_Chocolate_Bar_with_Banana_and.jpg"
+    },
+    {
+      "filename": "020_Milk_Chocolate_Bar_with_Banana_and.jpg",
+      "category": "lifestyle",
+      "size_kb": 652.505859375,
+      "path": "06_Images_Lifestyle/020_Milk_Chocolate_Bar_with_Banana_and.jpg"
+    },
+    {
+      "filename": "021_All_Products.png",
+      "category": "lifestyle",
+      "size_kb": 3793.689453125,
+      "path": "06_Images_Lifestyle/021_All_Products.png"
+    },
+    {
+      "filename": "022_Biscottino.png",
+      "category": "lifestyle",
+      "size_kb": 2892.35546875,
+      "path": "06_Images_Lifestyle/022_Biscottino.png"
+    },
+    {
+      "filename": "023_Pa\u00e7ocas.png",
+      "category": "lifestyle",
+      "size_kb": 2712.2783203125,
+      "path": "06_Images_Lifestyle/023_Pa\u00e7ocas.png"
+    },
+    {
+      "filename": "024_Pistachio.png",
+      "category": "lifestyle",
+      "size_kb": 2961.8564453125,
+      "path": "06_Images_Lifestyle/024_Pistachio.png"
+    },
+    {
+      "filename": "025_Truffles.png",
+      "category": "lifestyle",
+      "size_kb": 2721.7685546875,
+      "path": "06_Images_Lifestyle/025_Truffles.png"
+    },
+    {
+      "filename": "027_Juju.jpg",
+      "category": "lifestyle",
+      "size_kb": 28.7509765625,
+      "path": "06_Images_Lifestyle/027_Juju.jpg"
+    },
+    {
+      "filename": "028_LuizaGuerreiro.jpg",
+      "category": "lifestyle",
+      "size_kb": 34.5478515625,
+      "path": "06_Images_Lifestyle/028_LuizaGuerreiro.jpg"
+    },
+    {
+      "filename": "029_carolneves.jpg",
+      "category": "lifestyle",
+      "size_kb": 483.322265625,
+      "path": "06_Images_Lifestyle/029_carolneves.jpg"
+    },
+    {
+      "filename": "030_Augusto_Braga.jpg",
+      "category": "lifestyle",
+      "size_kb": 74.4755859375,
+      "path": "06_Images_Lifestyle/030_Augusto_Braga.jpg"
+    },
+    {
+      "filename": "031_Caramelized_White_Chocolate_Bar_wit.jpg",
+      "category": "lifestyle",
+      "size_kb": 566.6787109375,
+      "path": "06_Images_Lifestyle/031_Caramelized_White_Chocolate_Bar_wit.jpg"
+    },
+    {
+      "filename": "032_Chocolate_Covered_Passion_Fruit_Mar.jpg",
+      "category": "lifestyle",
+      "size_kb": 957.384765625,
+      "path": "06_Images_Lifestyle/032_Chocolate_Covered_Passion_Fruit_Mar.jpg"
+    },
+    {
+      "filename": "034_Chocolate_Covered_Vanilla_Marshmall.jpg",
+      "category": "lifestyle",
+      "size_kb": 749.5869140625,
+      "path": "06_Images_Lifestyle/034_Chocolate_Covered_Vanilla_Marshmall.jpg"
+    },
+    {
+      "filename": "035_Milk_Chocolate_Bar_with_Red_Berries.jpg",
+      "category": "lifestyle",
+      "size_kb": 713.7236328125,
+      "path": "06_Images_Lifestyle/035_Milk_Chocolate_Bar_with_Red_Berries.jpg"
+    },
+    {
+      "filename": "036_Milk_Chocolate_Bar_with_Red_Berries.jpg",
+      "category": "lifestyle",
+      "size_kb": 459.0498046875,
+      "path": "06_Images_Lifestyle/036_Milk_Chocolate_Bar_with_Red_Berries.jpg"
+    },
+    {
+      "filename": "037_Milk_Chocolate_Bar_with_Red_Berries.jpg",
+      "category": "lifestyle",
+      "size_kb": 447.0087890625,
+      "path": "06_Images_Lifestyle/037_Milk_Chocolate_Bar_with_Red_Berries.jpg"
+    },
+    {
+      "filename": "038_White_Chocolate_Bar_with_Passion_Fr.png",
+      "category": "lifestyle",
+      "size_kb": 4446.8359375,
+      "path": "06_Images_Lifestyle/038_White_Chocolate_Bar_with_Passion_Fr.png"
+    },
+    {
+      "filename": "039_White_Chocolate_Bar_with_Passion_Fr.jpg",
+      "category": "lifestyle",
+      "size_kb": 439.453125,
+      "path": "06_Images_Lifestyle/039_White_Chocolate_Bar_with_Passion_Fr.jpg"
+    },
+    {
+      "filename": "040_White_Chocolate_Bar_with_Passion_Fr.jpg",
+      "category": "lifestyle",
+      "size_kb": 745.302734375,
+      "path": "06_Images_Lifestyle/040_White_Chocolate_Bar_with_Passion_Fr.jpg"
+    },
+    {
+      "filename": "041_White_Chocolate_Bar_with_Passion_Fr.jpg",
+      "category": "lifestyle",
+      "size_kb": 681.6904296875,
+      "path": "06_Images_Lifestyle/041_White_Chocolate_Bar_with_Passion_Fr.jpg"
+    },
+    {
+      "filename": "042_White_Chocolate_Bar_with_Pistachio.jpg",
+      "category": "lifestyle",
+      "size_kb": 684.3623046875,
+      "path": "06_Images_Lifestyle/042_White_Chocolate_Bar_with_Pistachio.jpg"
+    },
+    {
+      "filename": "043_White_Chocolate_Bar_with_Pistachio.jpg",
+      "category": "lifestyle",
+      "size_kb": 476.7822265625,
+      "path": "06_Images_Lifestyle/043_White_Chocolate_Bar_with_Pistachio.jpg"
+    },
+    {
+      "filename": "044_White_Chocolate_Bar_with_Pistachio.jpg",
+      "category": "lifestyle",
+      "size_kb": 547.90234375,
+      "path": "06_Images_Lifestyle/044_White_Chocolate_Bar_with_Pistachio.jpg"
+    },
+    {
+      "filename": "045_bean-to-bar-banner_deskto.jpg",
+      "category": "lifestyle",
+      "size_kb": 382.1865234375,
+      "path": "06_Images_Lifestyle/045_bean-to-bar-banner_deskto.jpg"
+    },
+    {
+      "filename": "046_Vector_70x_cd5b6cce-1745-.svg",
+      "category": "lifestyle",
+      "size_kb": 2.2978515625,
+      "path": "06_Images_Lifestyle/046_Vector_70x_cd5b6cce-1745-.svg"
+    },
+    {
+      "filename": "047_all_products.png",
+      "category": "lifestyle",
+      "size_kb": 3793.703125,
+      "path": "06_Images_Lifestyle/047_all_products.png"
+    },
+    {
+      "filename": "048_d694f05acef14f3b825b7deb8.jpg",
+      "category": "lifestyle",
+      "size_kb": 86.76953125,
+      "path": "06_Images_Lifestyle/048_d694f05acef14f3b825b7deb8.jpg"
+    },
+    {
+      "filename": "049_hazelnut_background.png",
+      "category": "lifestyle",
+      "size_kb": 2.3994140625,
+      "path": "06_Images_Lifestyle/049_hazelnut_background.png"
+    },
+    {
+      "filename": "050_poliois_50x_ba662150-d27c.png",
+      "category": "lifestyle",
+      "size_kb": 1.9658203125,
+      "path": "06_Images_Lifestyle/050_poliois_50x_ba662150-d27c.png"
+    },
+    {
+      "filename": "051_lactose_50x_5ed5427a-0328.png",
+      "category": "lifestyle",
+      "size_kb": 2.2421875,
+      "path": "06_Images_Lifestyle/051_lactose_50x_5ed5427a-0328.png"
+    },
+    {
+      "filename": "052_acucar_50x_5c9a3448-5a4d-.png",
+      "category": "lifestyle",
+      "size_kb": 2.177734375,
+      "path": "06_Images_Lifestyle/052_acucar_50x_5c9a3448-5a4d-.png"
+    },
+    {
+      "filename": "053_Bombons_Avela_com_Cacau_8.png",
+      "category": "lifestyle",
+      "size_kb": 192.70703125,
+      "path": "06_Images_Lifestyle/053_Bombons_Avela_com_Cacau_8.png"
+    },
+    {
+      "filename": "054_whey_50x_02db9723-13a9-43.png",
+      "category": "lifestyle",
+      "size_kb": 2.41796875,
+      "path": "06_Images_Lifestyle/054_whey_50x_02db9723-13a9-43.png"
+    },
+    {
+      "filename": "055_06550559cae34cb4b0a87a0e8.jpg",
+      "category": "lifestyle",
+      "size_kb": 76.4453125,
+      "path": "06_Images_Lifestyle/055_06550559cae34cb4b0a87a0e8.jpg"
+    },
+    {
+      "filename": "057_pistachio_background_bann.png",
+      "category": "lifestyle",
+      "size_kb": 2.3994140625,
+      "path": "06_Images_Lifestyle/057_pistachio_background_bann.png"
+    },
+    {
+      "filename": "058_23897ce7d3a44c4fbac268d21.jpg",
+      "category": "lifestyle",
+      "size_kb": 2.251953125,
+      "path": "06_Images_Lifestyle/058_23897ce7d3a44c4fbac268d21.jpg"
+    },
+    {
+      "filename": "060_a6b593b4e6d44f118bfe36b8b.jpg",
+      "category": "lifestyle",
+      "size_kb": 131.9169921875,
+      "path": "06_Images_Lifestyle/060_a6b593b4e6d44f118bfe36b8b.jpg"
+    },
+    {
+      "filename": "062_d49b87ded5734ed1a34591ee2.jpg",
+      "category": "lifestyle",
+      "size_kb": 6.91015625,
+      "path": "06_Images_Lifestyle/062_d49b87ded5734ed1a34591ee2.jpg"
+    },
+    {
+      "filename": "065_c454a585f51d4d628aded38b4.jpg",
+      "category": "lifestyle",
+      "size_kb": 154.228515625,
+      "path": "06_Images_Lifestyle/065_c454a585f51d4d628aded38b4.jpg"
+    },
+    {
+      "filename": "067_8d172daaf04149eea1df73af1.jpg",
+      "category": "lifestyle",
+      "size_kb": 160.5205078125,
+      "path": "06_Images_Lifestyle/067_8d172daaf04149eea1df73af1.jpg"
+    },
+    {
+      "filename": "069_749f9c44512c4a87bd5bbb534.jpg",
+      "category": "lifestyle",
+      "size_kb": 79.416015625,
+      "path": "06_Images_Lifestyle/069_749f9c44512c4a87bd5bbb534.jpg"
+    },
+    {
+      "filename": "001_Vector.svg",
+      "category": "logo",
+      "size_kb": 2.375,
+      "path": "07_Logos/001_Vector.svg"
+    },
+    {
+      "filename": "003_Hazelnut_Chocolate_Truffle_-_Box_with_16.jpg",
+      "category": "product",
+      "size_kb": 101.9365234375,
+      "path": "05_Images_Product/003_Hazelnut_Chocolate_Truffle_-_Box_with_16.jpg"
+    },
+    {
+      "filename": "004_White_Chocolate_Biscottino_-_Can_with_8.jpg",
+      "category": "product",
+      "size_kb": 71.9306640625,
+      "path": "05_Images_Product/004_White_Chocolate_Biscottino_-_Can_with_8.jpg"
+    },
+    {
+      "filename": "005_Biscottino.png",
+      "category": "product",
+      "size_kb": 2892.369140625,
+      "path": "05_Images_Product/005_Biscottino.png"
+    },
+    {
+      "filename": "006_Caramelized_White_Chocolate_Bar_wit.png",
+      "category": "product",
+      "size_kb": 4454.8828125,
+      "path": "05_Images_Product/006_Caramelized_White_Chocolate_Bar_wit.png"
+    },
+    {
+      "filename": "007_Chocolate_Covered_Passion_Fruit_Mar.png",
+      "category": "product",
+      "size_kb": 1477.4580078125,
+      "path": "05_Images_Product/007_Chocolate_Covered_Passion_Fruit_Mar.png"
+    },
+    {
+      "filename": "012_Hazelnut_Chocolate_Truffle_-_Box_with_16.jpg",
+      "category": "product",
+      "size_kb": 89.6904296875,
+      "path": "05_Images_Product/012_Hazelnut_Chocolate_Truffle_-_Box_with_16.jpg"
+    },
+    {
+      "filename": "013_Hazelnut_Chocolate_Truffle_-_Box_with_16.jpg",
+      "category": "product",
+      "size_kb": 67.0361328125,
+      "path": "05_Images_Product/013_Hazelnut_Chocolate_Truffle_-_Box_with_16.jpg"
+    },
+    {
+      "filename": "014_Hazelnut_Chocolate_Truffle___Can_wi.jpg",
+      "category": "product",
+      "size_kb": 97.6015625,
+      "path": "05_Images_Product/014_Hazelnut_Chocolate_Truffle___Can_wi.jpg"
+    },
+    {
+      "filename": "015_Hazelnut_Chocolate_Truffle_-_Can_with_10.jpg",
+      "category": "product",
+      "size_kb": 59.1826171875,
+      "path": "05_Images_Product/015_Hazelnut_Chocolate_Truffle_-_Can_with_10.jpg"
+    },
+    {
+      "filename": "016_Hazelnut_Chocolate_Truffle_-_Can_with_10.jpg",
+      "category": "product",
+      "size_kb": 72.0146484375,
+      "path": "05_Images_Product/016_Hazelnut_Chocolate_Truffle_-_Can_with_10.jpg"
+    },
+    {
+      "filename": "017_Hazelnut_Chocolate_Truffle_-_Can_with_10.jpg",
+      "category": "product",
+      "size_kb": 78.306640625,
+      "path": "05_Images_Product/017_Hazelnut_Chocolate_Truffle_-_Can_with_10.jpg"
+    },
+    {
+      "filename": "018_Milk_Chocolate_Bar___250g_Pouch.png",
+      "category": "product",
+      "size_kb": 5375.38671875,
+      "path": "05_Images_Product/018_Milk_Chocolate_Bar___250g_Pouch.png"
+    },
+    {
+      "filename": "019_Milk_Chocolate_Bar_with_Banana_and.png",
+      "category": "product",
+      "size_kb": 4300.775390625,
+      "path": "05_Images_Product/019_Milk_Chocolate_Bar_with_Banana_and.png"
+    },
+    {
+      "filename": "022_Chocolate_Covered_Red_Berries_Marsh.png",
+      "category": "product",
+      "size_kb": 1447.73828125,
+      "path": "05_Images_Product/022_Chocolate_Covered_Red_Berries_Marsh.png"
+    },
+    {
+      "filename": "023_Chocolate_Covered_Vanilla_Marshmallow_-.png",
+      "category": "product",
+      "size_kb": 1505.9677734375,
+      "path": "05_Images_Product/023_Chocolate_Covered_Vanilla_Marshmallow_-.png"
+    },
+    {
+      "filename": "024_Milk_Chocolate_Bar_with_Red_Berries_and.png",
+      "category": "product",
+      "size_kb": 2033.9716796875,
+      "path": "05_Images_Product/024_Milk_Chocolate_Bar_with_Red_Berries_and.png"
+    },
+    {
+      "filename": "025_Pistachio_White_Chocolate_Bar_-_706oz_20.png",
+      "category": "product",
+      "size_kb": 222.7197265625,
+      "path": "05_Images_Product/025_Pistachio_White_Chocolate_Bar_-_706oz_20.png"
+    },
+    {
+      "filename": "027_Pistachio_White_Chocolate_Bar_-_706oz_20.png",
+      "category": "product",
+      "size_kb": 409.30859375,
+      "path": "05_Images_Product/027_Pistachio_White_Chocolate_Bar_-_706oz_20.png"
+    },
+    {
+      "filename": "028_Pistachio_White_Chocolate_Bar___706.png",
+      "category": "product",
+      "size_kb": 399.080078125,
+      "path": "05_Images_Product/028_Pistachio_White_Chocolate_Bar___706.png"
+    },
+    {
+      "filename": "029_Pistachio_White_Chocolate_Truffle__.jpg",
+      "category": "product",
+      "size_kb": 88.8642578125,
+      "path": "05_Images_Product/029_Pistachio_White_Chocolate_Truffle__.jpg"
+    },
+    {
+      "filename": "030_Pistachio_White_Chocolate_Truffle__.jpg",
+      "category": "product",
+      "size_kb": 57.0556640625,
+      "path": "05_Images_Product/030_Pistachio_White_Chocolate_Truffle__.jpg"
+    },
+    {
+      "filename": "031_Pistachio_White_Chocolate_Truffle_-_Box.jpg",
+      "category": "product",
+      "size_kb": 75.41796875,
+      "path": "05_Images_Product/031_Pistachio_White_Chocolate_Truffle_-_Box.jpg"
+    },
+    {
+      "filename": "032_Pistachio_White_Chocolate_Truffle__.jpg",
+      "category": "product",
+      "size_kb": 59.9267578125,
+      "path": "05_Images_Product/032_Pistachio_White_Chocolate_Truffle__.jpg"
+    },
+    {
+      "filename": "033_Pistachio_White_Chocolate_Truffle__.jpg",
+      "category": "product",
+      "size_kb": 65.1748046875,
+      "path": "05_Images_Product/033_Pistachio_White_Chocolate_Truffle__.jpg"
+    },
+    {
+      "filename": "034_Pistachio_White_Chocolate_Truffle_-_Can.jpg",
+      "category": "product",
+      "size_kb": 49.4521484375,
+      "path": "05_Images_Product/034_Pistachio_White_Chocolate_Truffle_-_Can.jpg"
+    },
+    {
+      "filename": "035_Pistachio_White_Chocolate_Truffle_-_Can.jpg",
+      "category": "product",
+      "size_kb": 66.0751953125,
+      "path": "05_Images_Product/035_Pistachio_White_Chocolate_Truffle_-_Can.jpg"
+    },
+    {
+      "filename": "036_Pistachio_White_Chocolate_Truffle__.jpg",
+      "category": "product",
+      "size_kb": 49.1982421875,
+      "path": "05_Images_Product/036_Pistachio_White_Chocolate_Truffle__.jpg"
+    },
+    {
+      "filename": "037_White_Chocolate_Bar_with_Pistachio_and_S.png",
+      "category": "product",
+      "size_kb": 4404.2080078125,
+      "path": "05_Images_Product/037_White_Chocolate_Bar_with_Pistachio_and_S.png"
+    },
+    {
+      "filename": "038_White_Chocolate_Biscottino_-_Box_with_15.jpg",
+      "category": "product",
+      "size_kb": 73.1396484375,
+      "path": "05_Images_Product/038_White_Chocolate_Biscottino_-_Box_with_15.jpg"
+    },
+    {
+      "filename": "039_White_Chocolate_Biscottino___Box_wi.jpg",
+      "category": "product",
+      "size_kb": 47.046875,
+      "path": "05_Images_Product/039_White_Chocolate_Biscottino___Box_wi.jpg"
+    },
+    {
+      "filename": "040_White_Chocolate_Biscottino_-_Box_with_15.jpg",
+      "category": "product",
+      "size_kb": 56.791015625,
+      "path": "05_Images_Product/040_White_Chocolate_Biscottino_-_Box_with_15.jpg"
+    },
+    {
+      "filename": "041_White_Chocolate_Biscottino___Box_wi.jpg",
+      "category": "product",
+      "size_kb": 68.3740234375,
+      "path": "05_Images_Product/041_White_Chocolate_Biscottino___Box_wi.jpg"
+    },
+    {
+      "filename": "043_White_Chocolate_Biscottino___Can_wi.jpg",
+      "category": "product",
+      "size_kb": 49.4599609375,
+      "path": "05_Images_Product/043_White_Chocolate_Biscottino___Can_wi.jpg"
+    },
+    {
+      "filename": "044_White_Chocolate_Biscottino___Can_wi.jpg",
+      "category": "product",
+      "size_kb": 68.85546875,
+      "path": "05_Images_Product/044_White_Chocolate_Biscottino___Can_wi.jpg"
+    },
+    {
+      "filename": "045_White_Chocolate_Biscottino___Can_wi.jpg",
+      "category": "product",
+      "size_kb": 65.5302734375,
+      "path": "05_Images_Product/045_White_Chocolate_Biscottino___Can_wi.jpg"
+    },
+    {
+      "filename": "046_White_Chocolate_Pa\u00e7oca_-_Can_with_10_uni.jpg",
+      "category": "product",
+      "size_kb": 83.73828125,
+      "path": "05_Images_Product/046_White_Chocolate_Pa\u00e7oca_-_Can_with_10_uni.jpg"
+    },
+    {
+      "filename": "047_White_Chocolate_Pa\u00e7oca___Can_with_1.jpg",
+      "category": "product",
+      "size_kb": 38.9580078125,
+      "path": "05_Images_Product/047_White_Chocolate_Pa\u00e7oca___Can_with_1.jpg"
+    },
+    {
+      "filename": "048_White_Chocolate_Pa\u00e7oca_-_Can_with_10_uni.jpg",
+      "category": "product",
+      "size_kb": 68.2998046875,
+      "path": "05_Images_Product/048_White_Chocolate_Pa\u00e7oca_-_Can_with_10_uni.jpg"
+    },
+    {
+      "filename": "049_White_Chocolate_Pa\u00e7oca_-_Can_with_10_uni.jpg",
+      "category": "product",
+      "size_kb": 60.517578125,
+      "path": "05_Images_Product/049_White_Chocolate_Pa\u00e7oca_-_Can_with_10_uni.jpg"
+    },
+    {
+      "filename": "050_Barra_200g_Pistache_02_la.png",
+      "category": "product",
+      "size_kb": 423.2080078125,
+      "path": "05_Images_Product/050_Barra_200g_Pistache_02_la.png"
+    },
+    {
+      "filename": "051_beab_to_bar.png",
+      "category": "product",
+      "size_kb": 590.134765625,
+      "path": "05_Images_Product/051_beab_to_bar.png"
+    },
+    {
+      "filename": "052_hazelnut_bonbon_box.png",
+      "category": "product",
+      "size_kb": 135.779296875,
+      "path": "05_Images_Product/052_hazelnut_bonbon_box.png"
+    },
+    {
+      "filename": "053_adocantes_50x_d5331204-a511-49.png",
+      "category": "product",
+      "size_kb": 2.2568359375,
+      "path": "05_Images_Product/053_adocantes_50x_d5331204-a511-49.png"
+    },
+    {
+      "filename": "054_Pistachio_Bonbon_Box.png",
+      "category": "product",
+      "size_kb": 137.26171875,
+      "path": "05_Images_Product/054_Pistachio_Bonbon_Box.png"
+    },
+    {
+      "filename": "055_Display_Bombom_Pistache_8.png",
+      "category": "product",
+      "size_kb": 220.5537109375,
+      "path": "05_Images_Product/055_Display_Bombom_Pistache_8.png"
+    },
+    {
+      "filename": "056_Nutrition_facts_Caramelized_Wh.png",
+      "category": "product",
+      "size_kb": 54.56640625,
+      "path": "05_Images_Product/056_Nutrition_facts_Caramelized_Wh.png"
+    },
+    {
+      "filename": "058_Nutrition_facts_White_Chocolat.png",
+      "category": "product",
+      "size_kb": 53.7958984375,
+      "path": "05_Images_Product/058_Nutrition_facts_White_Chocolat.png"
+    },
+    {
+      "filename": "060_Nutrition_facts_White_Chocolat.png",
+      "category": "product",
+      "size_kb": 54.072265625,
+      "path": "05_Images_Product/060_Nutrition_facts_White_Chocolat.png"
+    },
+    {
+      "filename": "062_Nutrition_facts_White_Chocolat.png",
+      "category": "product",
+      "size_kb": 53.7587890625,
+      "path": "05_Images_Product/062_Nutrition_facts_White_Chocolat.png"
+    },
+    {
+      "filename": "064_Nutrition_facts_Pouch_Milk_Cho.png",
+      "category": "product",
+      "size_kb": 36.2509765625,
+      "path": "05_Images_Product/064_Nutrition_facts_Pouch_Milk_Cho.png"
+    },
+    {
+      "filename": "066_Pistachio_Bar.png",
+      "category": "product",
+      "size_kb": 136.90625,
+      "path": "05_Images_Product/066_Pistachio_Bar.png"
+    },
+    {
+      "filename": "067_Barra_250g_Pistache_850x_.png",
+      "category": "product",
+      "size_kb": 195.51171875,
+      "path": "05_Images_Product/067_Barra_250g_Pistache_850x_.png"
+    },
+    {
+      "filename": "068_white_biscottino_table_bo.png",
+      "category": "product",
+      "size_kb": 135.2177734375,
+      "path": "05_Images_Product/068_white_biscottino_table_bo.png"
+    },
+    {
+      "filename": "069_biscottino_background.png",
+      "category": "product",
+      "size_kb": 2.3984375,
+      "path": "05_Images_Product/069_biscottino_background.png"
+    },
+    {
+      "filename": "070_Biscottino_Display_Chocol.png",
+      "category": "product",
+      "size_kb": 285.1064453125,
+      "path": "05_Images_Product/070_Biscottino_Display_Chocol.png"
+    },
+    {
+      "filename": "071_pacoca_table.png",
+      "category": "product",
+      "size_kb": 138.2021484375,
+      "path": "05_Images_Product/071_pacoca_table.png"
+    },
+    {
+      "filename": "072_Pacoca_Branca_850x_b8182e.png",
+      "category": "product",
+      "size_kb": 265.9208984375,
+      "path": "05_Images_Product/072_Pacoca_Branca_850x_b8182e.png"
+    }
+  ]
+}

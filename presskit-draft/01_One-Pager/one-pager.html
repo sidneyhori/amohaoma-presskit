@@ -1,0 +1,600 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Haoma Press Kit - Premium Bean-to-Bar Chocolate</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --chocolate-dark: #3D2314;
+            --chocolate-medium: #5D3A1A;
+            --chocolate-light: #8B5A2B;
+            --gold: #C9A227;
+            --gold-light: #E5C76B;
+            --cream: #FDF8F0;
+            --cream-dark: #F5E6D3;
+            --white: #FFFFFF;
+            --text-dark: #2C1810;
+            --text-light: #6B4423;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: linear-gradient(135deg, var(--cream) 0%, var(--cream-dark) 100%);
+            color: var(--text-dark);
+            line-height: 1.6;
+            min-height: 100vh;
+        }
+
+        .page {
+            width: 8.5in;
+            min-height: 11in;
+            margin: 0 auto;
+            background: var(--white);
+            box-shadow: 0 0 30px rgba(61, 35, 20, 0.15);
+            position: relative;
+            overflow: hidden;
+        }
+
+        /* Decorative elements */
+        .page::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 8px;
+            background: linear-gradient(90deg, var(--chocolate-dark) 0%, var(--gold) 50%, var(--chocolate-dark) 100%);
+        }
+
+        .page::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 6px;
+            background: linear-gradient(90deg, var(--gold) 0%, var(--chocolate-dark) 50%, var(--gold) 100%);
+        }
+
+        /* Header Section */
+        .header {
+            background: linear-gradient(135deg, var(--chocolate-dark) 0%, var(--chocolate-medium) 100%);
+            padding: 40px 50px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .header::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -10%;
+            width: 400px;
+            height: 400px;
+            background: radial-gradient(circle, rgba(201, 162, 39, 0.15) 0%, transparent 70%);
+            border-radius: 50%;
+        }
+
+        .header-content {
+            display: flex;
+            align-items: center;
+            gap: 30px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .logo-container {
+            width: 100px;
+            height: 100px;
+            background: var(--cream);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 3px solid var(--gold);
+            flex-shrink: 0;
+        }
+
+        .logo-placeholder {
+            font-family: 'Playfair Display', serif;
+            font-size: 42px;
+            font-weight: 700;
+            color: var(--chocolate-dark);
+        }
+
+        .header-text {
+            flex: 1;
+        }
+
+        .headline {
+            font-family: 'Playfair Display', serif;
+            font-size: 36px;
+            font-weight: 700;
+            color: var(--gold-light);
+            margin-bottom: 8px;
+            letter-spacing: 1px;
+        }
+
+        .tagline {
+            font-size: 16px;
+            color: var(--cream-dark);
+            font-weight: 300;
+            letter-spacing: 0.5px;
+        }
+
+        .founded-badge {
+            display: inline-block;
+            background: var(--gold);
+            color: var(--chocolate-dark);
+            padding: 6px 16px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: 600;
+            margin-top: 12px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        /* Main Content */
+        .main-content {
+            padding: 35px 50px;
+        }
+
+        /* Section styling */
+        .section {
+            margin-bottom: 28px;
+        }
+
+        .section-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 20px;
+            font-weight: 600;
+            color: var(--chocolate-dark);
+            margin-bottom: 12px;
+            padding-bottom: 8px;
+            border-bottom: 2px solid var(--gold);
+            display: inline-block;
+        }
+
+        .section-content {
+            font-size: 13px;
+            color: var(--text-dark);
+            line-height: 1.7;
+        }
+
+        /* Overview Section */
+        .overview-text {
+            font-size: 14px;
+            color: var(--text-light);
+            line-height: 1.8;
+            background: linear-gradient(135deg, var(--cream) 0%, var(--cream-dark) 100%);
+            padding: 18px 22px;
+            border-radius: 8px;
+            border-left: 4px solid var(--gold);
+        }
+
+        /* Two Column Layout */
+        .two-column {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+        }
+
+        /* Differentiators */
+        .differentiators-list {
+            list-style: none;
+        }
+
+        .differentiators-list li {
+            position: relative;
+            padding-left: 24px;
+            margin-bottom: 10px;
+            font-size: 12.5px;
+            color: var(--text-dark);
+            line-height: 1.6;
+        }
+
+        .differentiators-list li::before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            top: 0;
+            color: var(--gold);
+            font-weight: 700;
+            font-size: 14px;
+        }
+
+        .differentiators-list li strong {
+            color: var(--chocolate-dark);
+        }
+
+        /* Products Section */
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 15px;
+            margin-top: 15px;
+        }
+
+        .product-card {
+            background: linear-gradient(145deg, var(--cream) 0%, var(--white) 100%);
+            border-radius: 10px;
+            padding: 18px 15px;
+            text-align: center;
+            border: 1px solid var(--cream-dark);
+            transition: transform 0.2s, box-shadow 0.2s;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .product-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 3px;
+            background: linear-gradient(90deg, var(--chocolate-dark), var(--gold));
+        }
+
+        .product-number {
+            position: absolute;
+            top: 8px;
+            left: 10px;
+            width: 22px;
+            height: 22px;
+            background: var(--gold);
+            color: var(--chocolate-dark);
+            border-radius: 50%;
+            font-size: 11px;
+            font-weight: 700;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .product-icon {
+            font-size: 28px;
+            margin-bottom: 10px;
+        }
+
+        .product-name {
+            font-family: 'Playfair Display', serif;
+            font-size: 13px;
+            font-weight: 600;
+            color: var(--chocolate-dark);
+            margin-bottom: 6px;
+            line-height: 1.4;
+        }
+
+        .product-details {
+            font-size: 11px;
+            color: var(--text-light);
+            margin-bottom: 8px;
+        }
+
+        .product-price {
+            font-size: 16px;
+            font-weight: 700;
+            color: var(--gold);
+        }
+
+        /* Where to Buy */
+        .buy-section {
+            background: linear-gradient(135deg, var(--chocolate-dark) 0%, var(--chocolate-medium) 100%);
+            border-radius: 12px;
+            padding: 22px 28px;
+            color: var(--cream);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .buy-section::before {
+            content: '';
+            position: absolute;
+            bottom: -30px;
+            right: -30px;
+            width: 150px;
+            height: 150px;
+            background: radial-gradient(circle, rgba(201, 162, 39, 0.2) 0%, transparent 70%);
+            border-radius: 50%;
+        }
+
+        .buy-content {
+            position: relative;
+            z-index: 1;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .buy-left h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 18px;
+            color: var(--gold-light);
+            margin-bottom: 8px;
+        }
+
+        .buy-left p {
+            font-size: 12px;
+            color: var(--cream-dark);
+            margin-bottom: 4px;
+        }
+
+        .buy-right {
+            text-align: right;
+        }
+
+        .website-url {
+            font-size: 16px;
+            font-weight: 600;
+            color: var(--gold);
+            margin-bottom: 8px;
+        }
+
+        .shipping-info {
+            font-size: 11px;
+            color: var(--cream-dark);
+            background: rgba(255,255,255,0.1);
+            padding: 6px 12px;
+            border-radius: 15px;
+        }
+
+        /* Contact Section */
+        .contact-section {
+            background: var(--cream);
+            border-radius: 10px;
+            padding: 20px 25px;
+            border: 2px solid var(--gold);
+            text-align: center;
+        }
+
+        .contact-section h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 16px;
+            color: var(--chocolate-dark);
+            margin-bottom: 10px;
+        }
+
+        .contact-section p {
+            font-size: 12px;
+            color: var(--text-light);
+            margin-bottom: 12px;
+        }
+
+        .contact-url {
+            display: inline-block;
+            background: var(--chocolate-dark);
+            color: var(--gold-light);
+            padding: 10px 24px;
+            border-radius: 25px;
+            font-size: 13px;
+            font-weight: 500;
+            text-decoration: none;
+        }
+
+        /* Footer */
+        .footer {
+            background: var(--chocolate-dark);
+            padding: 20px 50px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .footer-left {
+            display: flex;
+            gap: 25px;
+        }
+
+        .footer-item {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .footer-label {
+            font-size: 9px;
+            color: var(--gold);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 3px;
+        }
+
+        .footer-value {
+            font-size: 11px;
+            color: var(--cream);
+        }
+
+        .footer-right {
+            text-align: right;
+        }
+
+        .valuation {
+            font-size: 18px;
+            font-weight: 700;
+            color: var(--gold);
+        }
+
+        .valuation-label {
+            font-size: 9px;
+            color: var(--cream-dark);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        /* Print styles */
+        @media print {
+            body {
+                background: white;
+            }
+            .page {
+                box-shadow: none;
+                margin: 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="page">
+        <!-- Header -->
+        <header class="header">
+            <div class="header-content">
+                <div class="logo-container">
+                    <span class="logo-placeholder">H</span>
+                </div>
+                <div class="header-text">
+                    <h1 class="headline">Haoma</h1>
+                    <p class="tagline">Premium Bean-to-Bar Chocolate</p>
+                    <span class="founded-badge">Founded 2017 • Divinopolis, Brazil</span>
+                </div>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Company Overview -->
+            <section class="section">
+                <h2 class="section-title">Company Overview</h2>
+                <div class="overview-text">
+                    <strong>Haoma</strong> is a Brazilian premium chocolate brand offering exclusive, really healthy and tasty chocolates made only with natural and selected ingredients. Founded by Iana Macedo and Thiago Amaral in 2017, the company has grown to become a leader in functional chocolate, backed by partners including wellness influencer Juju Norremose (1.3M followers) and investors Moriah Asset and Baraúna. Haoma is now expanding into the US market, led by Brazilian entrepreneurs Priscila and Sidney Hawthorne from their base in Miami.
+                </div>
+            </section>
+
+            <!-- Two Column: Differentiators & Mission -->
+            <div class="two-column">
+                <section class="section">
+                    <h2 class="section-title">Why Haoma is Different</h2>
+                    <ul class="differentiators-list">
+                        <li><strong>Bean-to-Bar Production:</strong> Total control from cocoa bean selection to final product</li>
+                        <li><strong>100% Brazilian Cocoa:</strong> Sourced from responsibly grown farms in south of Bahia</li>
+                        <li><strong>No Added Sugar:</strong> Lactose-free with no artificial sweeteners</li>
+                        <li><strong>Functional Ingredients:</strong> Infused with whey protein, collagen, and vitamins</li>
+                        <li><strong>Clean Label:</strong> Transparent, natural ingredients you can trust</li>
+                    </ul>
+                </section>
+
+                <section class="section">
+                    <h2 class="section-title">Product Categories</h2>
+                    <ul class="differentiators-list">
+                        <li><strong>Chocolate Bars</strong> – Premium single-origin varieties</li>
+                        <li><strong>Truffles</strong> – Signature hazelnut with whey protein</li>
+                        <li><strong>Marshmallows</strong> – Gourmet chocolate-covered treats</li>
+                        <li><strong>Biscottino</strong> – Italian-inspired chocolate cookies</li>
+                        <li><strong>Paçocas</strong> – Brazilian peanut butter chocolate</li>
+                    </ul>
+                </section>
+            </div>
+
+            <!-- Top Products -->
+            <section class="section">
+                <h2 class="section-title">Top Products</h2>
+                <div class="products-grid">
+                    <div class="product-card">
+                        <span class="product-number">1</span>
+                        <div class="product-icon">🍫</div>
+                        <h4 class="product-name">Hazelnut Chocolate Truffle</h4>
+                        <p class="product-details">Box with 16 units</p>
+                        <p class="product-price">$64.00</p>
+                    </div>
+                    <div class="product-card">
+                        <span class="product-number">2</span>
+                        <div class="product-icon">🍫</div>
+                        <h4 class="product-name">Pistachio White Chocolate Bar</h4>
+                        <p class="product-details">7.06oz (200g)</p>
+                        <p class="product-price">$50.00</p>
+                    </div>
+                    <div class="product-card">
+                        <span class="product-number">3</span>
+                        <div class="product-icon">🍫</div>
+                        <h4 class="product-name">Milk Chocolate Bar</h4>
+                        <p class="product-details">250g Pouch</p>
+                        <p class="product-price">$43.00</p>
+                    </div>
+                </div>
+                
+                <h3 style="font-family: 'Playfair Display', serif; font-size: 16px; color: var(--chocolate-dark); margin: 20px 0 15px; text-align: center;">Also Available</h3>
+                
+                <div class="products-grid">
+                    <div class="product-card">
+                        <span class="product-number">4</span>
+                        <div class="product-icon">🍫</div>
+                        <h4 class="product-name">Pistachio White Chocolate Truffle</h4>
+                        <p class="product-details">Box with 16 units • Polyol-Free</p>
+                        <p class="product-price">$64.00</p>
+                    </div>
+                    <div class="product-card">
+                        <span class="product-number">5</span>
+                        <div class="product-icon">🍪</div>
+                        <h4 class="product-name">White Chocolate Biscottino</h4>
+                        <p class="product-details">Box with 15 units • Premium</p>
+                        <p class="product-price">$68.00</p>
+                    </div>
+                    <div class="product-card">
+                        <span class="product-number">6</span>
+                        <div class="product-icon">☁️</div>
+                        <h4 class="product-name">Passion Fruit Marshmallow</h4>
+                        <p class="product-details">120g can • Nuage Line</p>
+                        <p class="product-price">$46.00</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Where to Buy -->
+            <section class="section">
+                <div class="buy-section">
+                    <div class="buy-content">
+                        <div class="buy-left">
+                            <h3>Where to Buy</h3>
+                            <p>Shop directly from our official website</p>
+                            <p>Free shipping on orders over $150</p>
+                        </div>
+                        <div class="buy-right">
+                            <p class="website-url">amohaoma.us</p>
+                            <span class="shipping-info">Ships Mon-Thu with cold packs</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Press Contact -->
+            <section class="section">
+                <div class="contact-section">
+                    <h3>Press Contact</h3>
+                    <p>For media inquiries, partnership opportunities, and press kit requests</p>
+                    <span class="contact-url">amohaoma.us/pages/contact</span>
+                </div>
+            </section>
+        </main>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="footer-left">
+                <div class="footer-item">
+                    <span class="footer-label">Founders (Brazil)</span>
+                    <span class="footer-value">Iana Macedo & Thiago Amaral</span>
+                </div>
+                <div class="footer-item">
+                    <span class="footer-label">Partners (Brazil)</span>
+                    <span class="footer-value">Juju Norremose & Sérgio Bruno</span>
+                </div>
+                <div class="footer-item">
+                    <span class="footer-label">US Expansion</span>
+                    <span class="footer-value">Priscila & Sidney Hawthorne</span>
+                </div>
+            </div>
+            <div class="footer-right">
+                <p class="valuation">~$20M USD</p>
+                <p class="valuation-label">Valuation March 2024</p>
+            </div>
+        </footer>
+    </div>
+</body>
+</html>
