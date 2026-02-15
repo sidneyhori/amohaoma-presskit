@@ -24,13 +24,13 @@ ul, ol { list-style: none; }
 /* ---------- Custom Properties ---------- */
 :root {
   /* Primary */
-  --color-dark-chocolate: #3D2314;
+  --color-dark-chocolate: #45382a;
   --color-milk-chocolate: #8B5A2B;
   --color-cocoa-brown: #5D3A1A;
 
   /* Secondary */
-  --color-cream: #F5F0E8;
-  --color-gold: #C9A227;
+  --color-cream: #ede3cf;
+  --color-gold: #827653;
   --color-vanilla: #FFF8E7;
 
   /* Accent */
@@ -53,9 +53,9 @@ ul, ol { list-style: none; }
   --radius-lg: 20px;
 
   /* Shadow */
-  --shadow-sm: 0 2px 8px rgba(61,35,20,.06);
-  --shadow-md: 0 4px 20px rgba(61,35,20,.10);
-  --shadow-lg: 0 8px 40px rgba(61,35,20,.14);
+  --shadow-sm: 0 2px 8px rgba(69,56,42,.06);
+  --shadow-md: 0 4px 20px rgba(69,56,42,.10);
+  --shadow-lg: 0 8px 40px rgba(69,56,42,.14);
 }
 
 /* ---------- Typography ---------- */
@@ -117,7 +117,7 @@ section:nth-child(even) { background: var(--color-vanilla); }
   color: var(--color-white);
 }
 .btn-gold:hover {
-  background: #b8921f;
+  background: #6e6446;
   color: var(--color-white);
   transform: translateY(-1px);
   box-shadow: var(--shadow-md);
@@ -155,7 +155,7 @@ section:nth-child(even) { background: var(--color-vanilla); }
   transition: all .3s ease;
 }
 .site-nav.scrolled {
-  background: rgba(245,240,232,.85);
+  background: rgba(237,227,207,.85);
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
   box-shadow: 0 1px 0 var(--color-border);
@@ -216,7 +216,7 @@ section:nth-child(even) { background: var(--color-vanilla); }
   display: none;
   position: fixed;
   top: 0; left: 0; right: 0; bottom: 0;
-  background: rgba(245,240,232,.97);
+  background: rgba(237,227,207,.97);
   backdrop-filter: blur(20px);
   -webkit-backdrop-filter: blur(20px);
   z-index: 999;
@@ -611,7 +611,7 @@ section:nth-child(even) { background: var(--color-vanilla); }
   display: none;
   position: fixed;
   inset: 0;
-  background: rgba(61,35,20,.6);
+  background: rgba(69,56,42,.6);
   backdrop-filter: blur(4px);
   z-index: 2000;
   align-items: center;
@@ -760,7 +760,7 @@ section:nth-child(even) { background: var(--color-vanilla); }
 .gallery-item-overlay {
   position: absolute;
   inset: 0;
-  background: rgba(61,35,20,.5);
+  background: rgba(69,56,42,.5);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -1018,7 +1018,7 @@ section:nth-child(even) { background: var(--color-vanilla); }
 }
 .footer-col a:hover { opacity: 1; color: var(--color-gold); }
 .footer-bottom {
-  border-top: 1px solid rgba(245,240,232,.12);
+  border-top: 1px solid rgba(237,227,207,.12);
   padding-top: 24px;
   display: flex;
   justify-content: space-between;
