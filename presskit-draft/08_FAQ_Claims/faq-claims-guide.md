@@ -26,17 +26,16 @@ This section provides legally compliant, approved language for all Haoma product
 ### "No Added Sugar" Claim
 
 **What This Means:**
-Haoma products contain no refined cane sugar, beet sugar, or other traditional sugars added during manufacturing. Sweetness comes from maltitol, a sugar alcohol derived from natural sources.
+Haoma products contain no refined cane sugar, beet sugar, or other traditional sugars added during manufacturing. Sweetness comes from stevia combined with isomalto-oligosaccharides (a prebiotic fiber derived from cassava).
 
 **Approved Language:**
 - "No added sugar*"
-- "Sweetened with maltitol, not sugar"
+- "Sweetened with stevia & isomalto-oligosaccharides, not sugar"
 - "Zero grams of added sugar per serving"
 - "No refined sugar added"
 
 **Required Disclaimers:**
 - *"Not a low-calorie food. See nutrition facts for calorie and sugar content."
-- *"Excessive consumption may have a laxative effect."
 
 **Important Notes:**
 - Products naturally contain small amounts of sugar from cocoa and other ingredients
@@ -67,7 +66,7 @@ Haoma products contain less than 0.1% lactose, meeting FDA standards for "lactos
 ### "Bean-to-Bar" Claim
 
 **What This Means:**
-Haoma controls every step of chocolate production, from sourcing raw cocoa beans to the finished chocolate bar. This ensures quality control, traceability, and artisanal craftsmanship throughout the entire process.
+Haoma controls every step of chocolate production, from sourcing raw cocoa beans to the finished chocolate bar. This ensures quality control, traceability, and Bean to Bar craftsmanship throughout the entire process.
 
 **Approved Language:**
 - "Bean-to-bar chocolate maker"
@@ -99,7 +98,7 @@ Certain Haoma products (like the Pistachio White Chocolate Bar) contain NO sugar
 - Pistachio White Chocolate Bar
 - [List other polyol-free products as available]
 
-**Products That Contain Polyols (Maltitol):**
+**Products That Use Stevia & IMO:**
 - Hazelnut Bonbon with Whey Protein
 - Most other Haoma chocolate products
 
@@ -213,10 +212,10 @@ Haoma products are formulated with functional ingredients that provide benefits 
 
 #### Q: What makes Haoma different from other chocolates?
 
-**A:** Haoma is Brazil's first functional bean-to-bar chocolate brand, combining artisanal chocolate-making with purposeful nutrition. Unlike conventional chocolates, we:
+**A:** Haoma is Brazil's first functional bean-to-bar chocolate brand, combining Bean to Bar chocolate-making with purposeful nutrition. Unlike conventional chocolates, we:
 
 - Use 100% Brazilian cocoa sourced directly from family farms in south Bahia
-- Add NO refined sugar—sweetening naturally with maltitol
+- Add NO refined sugar—sweetening with stevia & isomalto-oligosaccharides (prebiotic fiber from cassava)
 - Infuse our chocolates with functional ingredients like whey protein, collagen, vitamins, and amino acids
 - Control the entire production process from bean to bar
 - Create products that satisfy cravings while supporting your wellness goals
@@ -236,22 +235,21 @@ Our flagship Hazelnut Bonbon with Whey Protein delivers 10g of protein per servi
 5. **Tempering**: Creating that perfect snap and shine
 6. **Molding**: Crafting each bar and bonbon by hand
 
-This artisanal approach ensures quality, traceability, and a truly unique chocolate experience you won't find in mass-produced brands.
+This Bean to Bar approach ensures quality, traceability, and a truly unique chocolate experience you won't find in mass-produced brands.
 
 ---
 
 #### Q: What sweetener does Haoma use?
 
-**A:** Haoma primarily uses **maltitol**, a sugar alcohol derived from natural sources like corn or wheat starch. Maltitol:
+**A:** Haoma primarily uses **stevia combined with isomalto-oligosaccharides** (IMO), a prebiotic fiber derived from cassava. This combination:
 
-- Provides sweetness similar to sugar with fewer calories
-- Has a minimal impact on blood glucose levels
+- Provides natural sweetness with no added sugar
+- Has minimal impact on blood glucose levels
 - Does not promote tooth decay
-- Is considered a natural sweetener
+- Isomalto-oligosaccharides serve as a prebiotic fiber supporting gut health
 
 **For those sensitive to sugar alcohols**, we also offer polyol-free options like our Pistachio White Chocolate Bar.
 
-*Note: Excessive consumption of maltitol may have a laxative effect.*
 
 ---
 
@@ -260,7 +258,7 @@ This artisanal approach ensures quality, traceability, and a truly unique chocol
 **A:** Many Haoma products can fit into a ketogenic lifestyle due to their low net carb content. Our products:
 
 - Contain no added sugar
-- Use maltitol, which has a lower glycemic impact than sugar
+- Use stevia & isomalto-oligosaccharides, which have a lower glycemic impact than sugar
 - Are high in healthy fats from cocoa butter
 - Provide protein in many varieties
 
@@ -355,8 +353,8 @@ This is harmless crystallization of cocoa butter. The chocolate is still safe to
 **A:** Shipping policies vary by region:
 
 **United States:**
-- Free standard shipping on orders over $50
-- Flat rate $5.99 for orders under $50
+- Free standard shipping on orders over $150
+- Flat rate $5.99 for orders under $150
 
 **Brazil:**
 - Free shipping on orders over R$150
@@ -437,7 +435,7 @@ This is harmless crystallization of cocoa butter. The chocolate is still safe to
 - Gift cards
 
 **How to Request a Return:**
-Email support@amohaoma.us with your order number and reason for return.
+Email contact@amohaoma.us with your order number and reason for return.
 
 ---
 
@@ -542,7 +540,7 @@ Iana and Thiago met [context - to be completed] and discovered a shared passion 
 - Podcasters and video creators
 
 **How to Request:**
-Email press@amohaoma.us with:
+Email contact@amohaoma.us with:
 - Your name and publication/platform
 - Links to recent work
 - Audience size/demographics
@@ -564,7 +562,7 @@ Email press@amohaoma.us with:
 **A:** 
 
 **For Media Inquiries:**
-- **Email:** press@amohaoma.us
+- **Email:** contact@amohaoma.us
 - **Response time:** 24-48 hours
 
 **Press Contact:**
@@ -599,7 +597,7 @@ For time-sensitive media requests, call [number to be added].
 
 **How to Access:**
 1. Download from our press portal: [URL to be added]
-2. Or email press@amohaoma.us with your specific needs
+2. Or email contact@amohaoma.us with your specific needs
 
 **Usage Rights:**
 All media kit images are provided for editorial use only. Commercial use requires separate permission.
@@ -638,14 +636,14 @@ All media kit images are provided for editorial use only. Commercial use require
 **Messaging Pillars:**
 1. Brazilian heritage and quality
 2. Functional nutrition
-3. Artisanal craftsmanship
+3. Bean to Bar craftsmanship
 4. Guilt-free indulgence
 
 **Full Brand Guidelines:**
 Download the complete brand guidelines document at: [URL to be added]
 
 **Questions?**
-Contact press@amohaoma.us for brand guideline clarifications.
+Contact contact@amohaoma.us for brand guideline clarifications.
 
 ---
 
@@ -671,15 +669,15 @@ Contact press@amohaoma.us for brand guideline clarifications.
 ## CONTACT INFORMATION
 
 **Customer Service:**
-- Email: support@amohaoma.us
+- Email: contact@amohaoma.us
 - Hours: Monday-Friday, 9am-6pm BRT
 
 **Press Inquiries:**
-- Email: press@amohaoma.us
+- Email: contact@amohaoma.us
 - Response: 24-48 hours
 
 **Wholesale/Retail:**
-- Email: wholesale@amohaoma.us
+- Email: contact@amohaoma.us
 
 **General:**
 - Website: [amohaoma.us](https://amohaoma.us)
