@@ -435,7 +435,7 @@ This is harmless crystallization of cocoa butter. The chocolate is still safe to
 - Gift cards
 
 **How to Request a Return:**
-Email info@fancygourmand.com with your order number and reason for return.
+Email contact@amohaoma.us with your order number and reason for return.
 
 ---
 
@@ -540,7 +540,7 @@ Iana and Thiago met [context - to be completed] and discovered a shared passion 
 - Podcasters and video creators
 
 **How to Request:**
-Email sidney@amohaoma.us with:
+Email contact@amohaoma.us with:
 - Your name and publication/platform
 - Links to recent work
 - Audience size/demographics
@@ -562,7 +562,7 @@ Email sidney@amohaoma.us with:
 **A:** 
 
 **For Media Inquiries:**
-- **Email:** sidney@amohaoma.us
+- **Email:** contact@amohaoma.us
 - **Response time:** 24-48 hours
 
 **Press Contact:**
@@ -597,7 +597,7 @@ For time-sensitive media requests, call [number to be added].
 
 **How to Access:**
 1. Download from our press portal: [URL to be added]
-2. Or email sidney@amohaoma.us with your specific needs
+2. Or email contact@amohaoma.us with your specific needs
 
 **Usage Rights:**
 All media kit images are provided for editorial use only. Commercial use requires separate permission.
@@ -643,7 +643,7 @@ All media kit images are provided for editorial use only. Commercial use require
 Download the complete brand guidelines document at: [URL to be added]
 
 **Questions?**
-Contact sidney@amohaoma.us for brand guideline clarifications.
+Contact contact@amohaoma.us for brand guideline clarifications.
 
 ---
 
@@ -669,15 +669,15 @@ Contact sidney@amohaoma.us for brand guideline clarifications.
 ## CONTACT INFORMATION
 
 **Customer Service:**
-- Email: info@fancygourmand.com
+- Email: contact@amohaoma.us
 - Hours: Monday-Friday, 9am-6pm BRT
 
 **Press Inquiries:**
-- Email: sidney@amohaoma.us
+- Email: contact@amohaoma.us
 - Response: 24-48 hours
 
 **Wholesale/Retail:**
-- Email: info@fancygourmand.com
+- Email: contact@amohaoma.us
 
 **General:**
 - Website: [amohaoma.us](https://amohaoma.us)
